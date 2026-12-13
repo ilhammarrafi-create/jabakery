@@ -6,3 +6,5 @@ dist/
 *.log
 .vscode/
 .idea/
+# Backup folder
+ecommerce-frontend-backup/
